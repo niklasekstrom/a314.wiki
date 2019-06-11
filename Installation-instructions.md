@@ -10,6 +10,7 @@ On the Raspberry side you should:
 * Copy the files a314d.conf, a314fs.conf, picmd.conf to /etc/opt/a314 as root.
 * Create the directory /home/pi/a314shared as user pi. I'm assuming you are using the default user pi from the Raspbian installation; if not then you can change this path in the file a314fs.conf.
 * Copy the file a314d.service (it's currently available [here](https://pastebin.com/zdhczA5R), it will be added to the repo soon) to the directory /lib/systemd/system as root.
+* Run `sudo systemctl daemon-reload` to let systemd find out about the new service file.
 * Run the command `sudo systemctl enable a314d` to let systemd start a314d automatically when the Raspberry boots. You can also run `sudo systemctl start a314d` to start a314d immediately without rebooting the Raspberry.
 
 On the Amiga side:
