@@ -22,3 +22,5 @@ On the Amiga side:
 At this point you should be able to boot from the boot disk and in a CLI run `pi uname -a` to execute the uname command on the Raspberry and print out that information in the Amiga CLI. Running `pi` without any arguments drops you into an interactive bash shell on the Raspberry. Note that the bash terminal runs in ANSI mode and assumes the terminal has 8 colors. By default Amiga only uses 4 colors, so some colors will not be seen. There's a small program, AddWBplane, that is available on [Fish disk 0543](http://aminet.net/package/misc/fish/fish-0543) that adds a bitplane so that you get 8 colors.
 
 To mount the PiDisk do `mount PI0: from DEVS:a314fs-mountlist`. You may also want to add the contents of a314fs-mountlist to your DEVS:mountlist file, so that you can simply write `mount PI0:` instead.
+
+Before powering off your Amiga you should do `pi sudo shutdown now` and wait a few seconds to let the Raspberry shutdown properly.
