@@ -4,7 +4,7 @@ On the Raspberry side you should:
 
 * Install the most recent version of Raspbian. Up until around January 2019 there was a bug in the Linux BCM2835 SPI driver, so you should use a version of Raspbian released after that (2019-04-08 or later).
 * In the file /boot/config.txt you should add a line that says `force_turbo=1`. The reason you want this is because the active SPI frequency is a fraction of the core frequency, which is 400 MHz when running at full speed, but that frequency is reduced to 250 MHz when the CPUs are not very busy. The Raspberry does SPI transfers using DMA, so the CPU is typically idle during a SPI transfer, and unfortunately that reduces the core frequency and therefore the SPI frequency, which we don't want. Therefore we force the core frequency to 400 MHz using that option.
-* In the file /boot/cmdline.txt you should add `spidev.bufsiz=65536`. Note that the options in the file form a single line of text. The spidev.bufsize is the maximum size of a single SPI transfer. The a314d daemon will use multiple SPI transfers to transfer more data than 64 kB.
+* In the file /boot/cmdline.txt you should add `spidev.bufsiz=65536` (please note that it says spidev.bufsiz, the 'e' is missing on purpose!). Note that the options in the file form a single line of text. The spidev.bufsize is the maximum size of a single SPI transfer. The a314d daemon will use multiple SPI transfers to transfer more data than 64 kB.
 * Create two directories as root: /opt/a314 and /etc/opt/a314.
 * Copy the files a314d, a314fs.py, picmd.py to /opt/a314 as root.
 * Copy the files a314d.conf, a314fs.conf, picmd.conf to /etc/opt/a314 as root.
