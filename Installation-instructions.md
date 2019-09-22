@@ -7,6 +7,7 @@ On the Raspberry side you should:
 * In the file /boot/cmdline.txt you should add `spidev.bufsiz=65536` (please note that it says spidev.bufsiz, the 'e' is missing on purpose!). Note that the options in the file form a single line of text. The spidev.bufsize is the maximum size of a single SPI transfer. The a314d daemon will use multiple SPI transfers to transfer more data than 64 kB.
 * Create two directories as root: /opt/a314 and /etc/opt/a314.
 * Copy the files a314d, a314fs.py, picmd.py to /opt/a314 as root.
+* Make the daemon executable: `sudo chmod +x /opt/a314/a314d`
 * Copy the files a314d.conf, a314fs.conf, picmd.conf to /etc/opt/a314 as root.
 * Create the directory /home/pi/a314shared as user pi. I'm assuming you are using the default user pi from the Raspbian installation; if not then you can change this path in the file a314fs.conf.
 * Copy the file a314d.service (it's currently available [here](https://pastebin.com/zdhczA5R), it will be added to the repo soon) to the directory /lib/systemd/system as root.
