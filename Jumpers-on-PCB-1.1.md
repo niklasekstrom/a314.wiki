@@ -26,7 +26,7 @@ The trapdoor expansion port has two RAS pins, RAS0 and RAS1, that signal the sta
 
 JMP3 controls if RAS0 is connected (closed) or disconnected (open) from A314. Hence:
 
-* On an A500 JMP3 should be open.
-* On an A500+ JMP3 should be closed.
+* In an A500 JMP3 should be open.
+* In an A500+ JMP3 should be closed.
 
-If JMP3 is closed on an A500 then A314 will respond to accesses that are intended for the motherboard RAM, which will not work well. It is possible, however, to disable the RAM that sits on the motherboard. By cutting jumper JP3 on the motherboard, and setting JMP3 on A314 to closed, then all memory accesses will be served by A314.
+If JMP3 is closed in an A500 then A314 will respond to accesses that are intended for the motherboard RAM, which will not work well. It is possible, however, to disable the RAM that sits on the motherboard. By cutting jumper JP3 on the motherboard, and setting JMP3 on A314 to closed, then all memory accesses will be served by A314.
