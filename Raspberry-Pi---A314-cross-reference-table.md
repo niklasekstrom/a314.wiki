@@ -6,6 +6,7 @@ If there is a question mark in the specific combination you're looking for, it m
 |:--|:-:|:-:|
 |Z|YES|YES|
 |ZW|YES|YES|
+|Z2W|?|YES|
 |1A|no|no|
 |1B|no|no|
 |1A+|?|?|
