@@ -17,5 +17,5 @@ A314-cp has been reported to work with:
 
 A314-cp has been reported to have problems with:
 * PiStorm32-Lite with RPI4, CM4(Lite+EMMC), running emu68
-*A500 with ACA500plus using the accelerator clockport
+* A500 with ACA500plus using the accelerator clockport
 * ... add your configuration here
