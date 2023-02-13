@@ -8,12 +8,12 @@ A314-600 has been reported to work with:
 
 A314-cp has been reported to work with:
 * A500 with Clockport-Adapter
-* A604N on A600 with PiStorm classic running emu68
+* A600 (on A604N) with PiStorm Classic, running emu68
 * Stock A1200
 * PiStorm32-Lite running Musashi
 * PiStorm32-Lite running emu68 (Zero2,3A+,3B)
 * ... add your configuration here
 
 A314-cp has been reported to have problems with:
-* PiStorm32-Lite with RPI4, CM4
+* PiStorm32-Lite with RPI4, CM4(Lite+EMMC), running emu68
 * ... add your configuration here
