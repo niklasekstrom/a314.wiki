@@ -12,8 +12,10 @@ A314-cp has been reported to work with:
 * Stock A1200
 * PiStorm32-Lite running Musashi
 * PiStorm32-Lite running emu68 (Zero2,3A+,3B)
+* A1200 with ACA1233n-40
 * ... add your configuration here
 
 A314-cp has been reported to have problems with:
 * PiStorm32-Lite with RPI4, CM4(Lite+EMMC), running emu68
+*A500 with ACA500plus using the accelerator clockport
 * ... add your configuration here
