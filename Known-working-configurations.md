@@ -13,6 +13,7 @@ A314-cp has been reported to work with:
 * PiStorm32-Lite running Musashi
 * PiStorm32-Lite running emu68 (Zero2,3A+,3B)
 * A1200 with ACA1233n-40
+* A1200 with TF1260 (Zero2)
 * ... add your configuration here
 
 A314-cp has been reported to have problems with:
