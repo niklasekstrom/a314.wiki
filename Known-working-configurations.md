@@ -7,8 +7,8 @@ A314-600 has been reported to work with:
 * Furia 33 MHz
 
 A314-cp has been reported to work with:
-* A500 with Clockport-Adapter
-* A600 (on A604N) with PiStorm Classic, running emu68
+* A500 with 68k Clockport-Adapter and Spacer
+* A600 (on A604N with Spacer), PiStorm600, running emu68
 * Stock A1200
 * PiStorm32-Lite running Musashi
 * PiStorm32-Lite running emu68 (Zero2,3A+,3B)
