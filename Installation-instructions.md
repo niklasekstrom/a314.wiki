@@ -4,7 +4,7 @@ Please follow the instructions here: https://github.com/niklasekstrom/a314/blob/
 
 ***
 
-The instructions below are kept around for the curious reader for the being but perhaps should be removed instead.
+The instructions below are kept around for the curious reader for the time being but perhaps should be removed instead.
 
 ***
 
