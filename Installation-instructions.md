@@ -1,3 +1,13 @@
+The instructions below are outdated!
+
+Please follow the instructions here: https://github.com/niklasekstrom/a314/blob/main/Software/README.md
+
+***
+
+The instructions below are kept around for the time being but perhaps should be removed instead.
+
+***
+
 Here follows instructions for installing software for A314.
 
 On the Raspberry side you should:
